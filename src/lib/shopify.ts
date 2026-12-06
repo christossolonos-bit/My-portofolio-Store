@@ -53,6 +53,10 @@ export const SHOPIFY_HANDLES: Record<string, string> = {
   choko: 'choko',
   'book-editor': 'book-editor',
   'client-work': 'client-work',
+  'phone-apps': 'phone-apps',
+  'lyra-local': 'lyra-local',
+  'mini-lyra': 'mini-lyra',
+  'custom-games': 'custom-games',
   ...ENV_HANDLES,
 }
 
@@ -69,6 +73,10 @@ export const SHOPIFY_VARIANT_IDS: Record<string, string> = {
   choko: '',
   'book-editor': '',
   'client-work': '',
+  'phone-apps': '',
+  'lyra-local': '',
+  'mini-lyra': '',
+  'custom-games': '',
   ...ENV_VARIANTS,
 }
 

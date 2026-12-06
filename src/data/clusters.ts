@@ -51,6 +51,16 @@ export const clusters: Cluster[] = [
     accent: '#f97316',
     projectIds: ['book-editor', 'client-work'],
   },
+  {
+    id: 'apps-games',
+    name: 'Apps & Games',
+    summary:
+      'Custom Android phone apps and games, from 3D characters and reminders to match-three puzzles.',
+    caseLine:
+      'Puppy Love 3D pet app · Lyra Local offline helper · Mini Lyra pocket assistant · Treat Match game.',
+    accent: '#ff8a5c',
+    projectIds: ['phone-apps', 'lyra-local', 'mini-lyra', 'custom-games'],
+  },
 ]
 
 export function projectsInCluster(cluster: Cluster): Project[] {

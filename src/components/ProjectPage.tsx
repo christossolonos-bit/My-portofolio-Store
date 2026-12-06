@@ -85,6 +85,17 @@ export function ProjectPage({ project, onBack }: ProjectPageProps) {
             <button type="button" className="cta" onClick={onRequest}>
               Discuss this build
             </button>
+            {project.repoUrl ? (
+              <a
+                className="project-link"
+                href={project.repoUrl}
+                target="_blank"
+                rel="noreferrer"
+                onClick={() => track('view_code', { projectId: project.id })}
+              >
+                View code on GitHub
+              </a>
+            ) : null}
             <ShopifyProductLink
               projectId={project.id}
               projectName={project.name}

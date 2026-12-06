@@ -16,6 +16,8 @@ export type Project = {
   /** Short bullets for compare / what’s included */
   includes: string[]
   youtubeId?: string
+  /** Public source code, shown as "View code on GitHub" */
+  repoUrl?: string
   videoSrc?: string
   posterSrc?: string
   videoTitle: string
@@ -278,7 +280,81 @@ export const projects: Project[] = [
     maturity: 'demo',
     includes: ["Pages + design","Your domain","~3 day starter"],
   },
+  {
+    id: 'phone-apps',
+    name: 'Custom Phone Apps',
+    tagline: 'Android apps built to order',
+    description:
+      'I can build custom phone apps for your idea or business: 3D characters, reminders and notifications, in-app shops, and AI that runs right on the phone. Packaged as a real Android app, ready for the Play Store.',
+    narration:
+      'Custom phone apps. The pictures are from Puppy Love, a 3D pet and reminder app built end to end for Android. Lyra Local and Mini Lyra are two more phone apps in this aisle.',
+    capability: 'Phone apps',
+    posterSrc: '/videos/phone-apps-poster.png',
+    videoTitle: 'Custom Phone Apps',
+    startingPrice: 0,
+    priceNote: 'Android app · Play Store ready · custom scope',
+    accent: '#ff8a5c',
+    category: 'Mobile',
+    maturity: 'demo',
+    includes: ["Android (Play Store ready)","3D, reminders, shops","On-phone AI optional"],
+  },
+  {
+    id: 'lyra-local',
+    name: 'Lyra Local',
+    tagline: 'A talking phone helper, fully offline',
+    description:
+      'An Android app made for older people and anyone who finds phones hard: open it, press one big button, and talk. Lyra makes calls, sets spoken reminders, plays the radio, checks the weather, reads things through the camera, and can write your life story. Her AI runs on the phone itself, with no keys, accounts, or settings to fill in.',
+    narration:
+      'Lyra Local runs Gemma on the phone through LiteRT-LM, with a 3D lip-synced hologram face. After a one-time download she works offline, and nothing leaves the phone.',
+    capability: 'Phone apps',
+    repoUrl: 'https://github.com/christossolonos-bit/Lyra-app-local',
+    posterSrc: '/videos/lyra-local-poster.png',
+    videoTitle: 'Lyra Local',
+    startingPrice: 0,
+    priceNote: 'Android · on-device AI · built for accessibility',
+    accent: '#2ec8ff',
+    category: 'Mobile',
+    maturity: 'demo',
+    includes: ["On-phone AI, works offline","Calls, reminders, radio","Camera reading + life story"],
+  },
+  {
+    id: 'mini-lyra',
+    name: 'Mini Lyra',
+    tagline: 'A personal AI assistant in your pocket',
+    description:
+      'A standalone Android assistant with a voice and a memory. Mini Lyra keeps reminders as phone notifications, a shopping list, a diary, and photos, remembers what you tell her, and only opens the apps you approve.',
+    narration:
+      'Mini Lyra uses NVIDIA Nemotron for her brain and Fish Audio for her voice. Her memory and your keys stay on the phone, and she updates herself from new releases.',
+    capability: 'Phone apps',
+    repoUrl: 'https://github.com/christossolonos-bit/phone-app-lyra',
+    posterSrc: '/videos/mini-lyra-poster.png',
+    videoTitle: 'Mini Lyra',
+    startingPrice: 0,
+    priceNote: 'Android · Capacitor · cloud AI + phone memory',
+    accent: '#5ec8ff',
+    category: 'Mobile',
+    maturity: 'demo',
+    includes: ["Voice + memory","Reminders, list, diary","Approved apps only"],
+  },
+  {
+    id: 'custom-games',
+    name: 'Custom Games',
+    tagline: 'Phone & web games from scratch',
+    description:
+      'I can design and code custom games: puzzle and match games, casual mini-games, 3D characters, scores and daily rewards. For phone, web, or inside your own app.',
+    narration:
+      'Custom games. Treat Match is a match-three game built inside Puppy Love, with scores, moves, and rewards.',
+    capability: 'Games',
+    posterSrc: '/videos/games-poster.png',
+    videoTitle: 'Custom Games',
+    startingPrice: 0,
+    priceNote: 'Phone or web game · custom scope',
+    accent: '#a86eff',
+    category: 'Games',
+    maturity: 'demo',
+    includes: ["Puzzle & casual games","Phone or web","Scores + rewards"],
+  },
 ]
 
 export const heroNarration =
-  'Welcome to Solonaras Portfolio. This is a showcase of what Christos can create: AI companions, voice systems, game agents, and custom builds. Scroll, watch each product tour, and I\'ll introduce the aisle.'
+  'Welcome to Solonaras Portfolio. This is a showcase of what Christos can create: AI companions, voice systems, game agents, phone apps, games, and custom builds. Scroll, watch each product tour, and I\'ll introduce the aisle.'

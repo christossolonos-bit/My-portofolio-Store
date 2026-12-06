@@ -36,7 +36,9 @@ export function ProjectVideo({
     ? (posterSrc ?? undefined)
     : youtubeId
       ? `https://i.ytimg.com/vi/${youtubeId}/hqdefault.jpg`
-      : undefined
+      : posterSrc
+  // Some builds show a still picture instead of a tour video
+  const hasVideo = isLocal || Boolean(youtubeId)
 
   // Chosen project + on screen + not mid welcome tour
   const shouldPlay = active && userStarted && inView && !touring
@@ -209,7 +211,7 @@ export function ProjectVideo({
           {thumb && (
             <img className="project-video-el" src={thumb} alt="" loading="lazy" />
           )}
-          {active && !shouldPlay && (
+          {hasVideo && active && !shouldPlay && (
             <button type="button" className="project-video-start" onClick={startYoutube}>
               Play video
             </button>
@@ -217,7 +219,7 @@ export function ProjectVideo({
         </>
       )}
       <div className="project-video-fade" />
-      {!shouldPlay && (
+      {hasVideo && !shouldPlay && (
         <div className="project-video-play" aria-hidden="true">
           <span />
         </div>

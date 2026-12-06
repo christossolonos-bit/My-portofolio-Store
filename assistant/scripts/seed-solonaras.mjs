@@ -452,6 +452,20 @@ const faqs = [
     ['client-work', 'web', 'pricing'],
   ),
 
+  // —— Phone apps & games ——
+  faq(
+    'faq-phone-apps',
+    'Do you make phone apps / mobile apps / Android apps?',
+    'Yes. Christos builds custom phone apps: 3D characters, reminders and notifications, in-app shops, and AI that runs on the phone. Examples: Puppy Love (a 3D pet and reminder app), Lyra Local (a talking helper for older people whose AI runs fully on the phone, offline), and Mini Lyra (a pocket assistant with voice, memory, reminders, and a diary). Apps are packaged for Android and the Play Store; scope is quoted per project.',
+    ['phone-apps', 'mobile'],
+  ),
+  faq(
+    'faq-custom-games',
+    'Do you make games? Can you build a custom game?',
+    'Yes. Christos designs and codes custom games: puzzle and match-three games, casual mini-games, and 3D characters with scores and daily rewards, for phone or web. Treat Match inside Puppy Love is an example. Scope is quoted per project.',
+    ['custom-games'],
+  ),
+
   // —— Short “tell me about X” ——
   ...[
     ['Luna Agent 5.0', 'full conversational AI companion prototype — mostly local, customization extra', 'luna-agent'],
@@ -466,6 +480,10 @@ const faqs = [
     ['Character Agents', 'personalized character agents for Discord, stream, web, or desktop movement', 'choko'],
     ['AuthorHub', 'author workspace for any book — editing not rewriting, with Kindle and print exports', 'book-editor'],
     ['Custom Websites', 'pages and design on your domain — about three days for starter scope', 'client-work'],
+    ['Lyra Local', 'an Android helper for older people — one big button, calls, spoken reminders, radio, weather, camera reading, and life stories, with AI running fully on the phone and no keys or accounts', 'lyra-local'],
+    ['Mini Lyra', 'a standalone Android assistant with NVIDIA Nemotron brain, Fish Audio voice, on-phone memory, reminders, shopping list, and diary', 'mini-lyra'],
+    ['Custom Phone Apps', 'custom Android apps — 3D characters, reminders, shops, and on-phone AI, Play Store ready', 'phone-apps'],
+    ['Custom Games', 'custom puzzle, casual, and 3D games for phone or web — scores and rewards included', 'custom-games'],
   ].map(([name, desc, tag], i) =>
     faq(
       `faq-about-${i}`,

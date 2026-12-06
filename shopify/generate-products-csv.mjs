@@ -162,6 +162,58 @@ const projects = [
     includes: ['Pages + design', 'Your domain', '~3 day starter'],
     capability: 'Client web',
   },
+  {
+    id: 'phone-apps',
+    name: 'Custom Phone Apps',
+    tagline: 'Android apps built to order',
+    description:
+      'I can build custom phone apps for your idea or business: 3D characters, reminders and notifications, in-app shops, and AI that runs right on the phone.',
+    startingPrice: 0,
+    priceNote: 'Android app · Play Store ready · custom scope',
+    category: 'Mobile',
+    maturity: 'demo',
+    includes: ['Android (Play Store ready)', '3D, reminders, shops', 'On-phone AI optional'],
+    capability: 'Phone apps',
+  },
+  {
+    id: 'lyra-local',
+    name: 'Lyra Local',
+    tagline: 'A talking phone helper, fully offline',
+    description:
+      'An Android app for older people and anyone who finds phones hard: calls, spoken reminders, radio, weather, camera reading, and life stories, with AI that runs on the phone itself.',
+    startingPrice: 0,
+    priceNote: 'Android · on-device AI · built for accessibility',
+    category: 'Mobile',
+    maturity: 'demo',
+    includes: ['On-phone AI, works offline', 'Calls, reminders, radio', 'Camera reading + life story'],
+    capability: 'Phone apps',
+  },
+  {
+    id: 'mini-lyra',
+    name: 'Mini Lyra',
+    tagline: 'A personal AI assistant in your pocket',
+    description:
+      'A standalone Android assistant with a voice and a memory: reminders, shopping list, diary, photos, and approved apps only.',
+    startingPrice: 0,
+    priceNote: 'Android · Capacitor · cloud AI + phone memory',
+    category: 'Mobile',
+    maturity: 'demo',
+    includes: ['Voice + memory', 'Reminders, list, diary', 'Approved apps only'],
+    capability: 'Phone apps',
+  },
+  {
+    id: 'custom-games',
+    name: 'Custom Games',
+    tagline: 'Phone & web games from scratch',
+    description:
+      'I can design and code custom games: puzzle and match games, casual mini-games, 3D characters, scores and daily rewards.',
+    startingPrice: 0,
+    priceNote: 'Phone or web game · custom scope',
+    category: 'Games',
+    maturity: 'demo',
+    includes: ['Puzzle & casual games', 'Phone or web', 'Scores + rewards'],
+    capability: 'Games',
+  },
 ]
 
 function esc(s) {
@@ -174,7 +226,9 @@ function body(p) {
     `<p><strong>${p.tagline}</strong></p>`,
     `<p>${p.description}</p>`,
     `<p>${p.priceNote}</p>`,
-    `<p>Starting from &euro;${p.startingPrice.toLocaleString('en-IE')} (scoped custom build).</p>`,
+    p.startingPrice
+      ? `<p>Starting from &euro;${p.startingPrice.toLocaleString('en-IE')} (scoped custom build).</p>`
+      : `<p>Priced per project (scoped custom build).</p>`,
     `<h3>What's included</h3>`,
     `<ul>${lis}</ul>`,
     `<p>Built by Christos Solonos / Solonaras. Contact via the portfolio store to scope your build.</p>`,

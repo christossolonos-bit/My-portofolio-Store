@@ -53,7 +53,7 @@ export function Hero() {
           <span className="brand-main">SOLONARAS</span>
           <span className="brand-sub">PORTFOLIO</span>
         </h1>
-        <p className="hero-line">AI builds you can watch. Tap a project.</p>
+        <p className="hero-line">AI builds, phone apps &amp; games. Tap a project.</p>
       </div>
     </section>
   )
